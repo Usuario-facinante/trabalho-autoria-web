@@ -94,6 +94,10 @@ h1 {
 #sidebar.invisivel {
     display: none;
 }
+.invisivel {
+    display: none;
+}
+
 .preto {
     color: brown;
 }

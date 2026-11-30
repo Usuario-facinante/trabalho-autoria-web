@@ -3,12 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="xadrez.css">
+    <link rel="stylesheet" href="xadrez.css">
     <title>Document</title>
 </head>
 <body>
-    <div class="tabuleiro" id="tabuleiro" onclick=""></div>
-    <p id ="texto"></p>
-    <script src="script.js"></script>    
+    <div class="container">
+        <button id="botao" onclick="alterar_vizu()"> > </button>
+           <aside id="sidebar"> 
+            <h2>MENU</h2>
+            <a href="/templates/index.HTML" >♙ básico</a> 
+            <a href="/templates/xadrez/xadrez.html">♙ Jogar</a>
+            <h3>ABERTURAS</h3>
+            <a href="/templates/Londres.html">♘ londres</a> 
+            <a href="/templates/gambitodadama.html">♕ gambito da dama</a>
+            <a href="/templates/ruylopez.html">♗ ruy lopez</a>
+
+        </aside>
+    
+    <div id = "xadrez">
+        <div class="tabuleiro" id="tabuleiro" onclick=""></div>
+    </div>
+    <script src="xadrez.js"></script>
+    <script src="/templates/script.js"></script>
 </body>
 </html>

@@ -16,7 +16,7 @@ function alterar_vizu() {
     num_vizu++
 }
 function mostrar_peao() {
-    const peao_mostrar = document.getElementById("peao") // ["♙", "♖", "♘", "♗", "♕", "♔"]
+    const peao_mostrar = document.getElementById("peao") 
     if (num_peao == 0) {
         const casa = document.createElement("div")
         casa.classList.add("preto")
