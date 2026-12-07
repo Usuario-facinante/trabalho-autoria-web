@@ -5,6 +5,10 @@ let num_cavalo = 0
 let num_rei = 0
 let num_bispo = 0
 let num_rainha = 0
+let peca_e4 = 0
+let peca_f4 = 0
+let peca_d4 = 0
+let peca_e3 = 0
 function alterar_vizu() {
     const sidebar = document.getElementById("sidebar")
     if (num_vizu % 2 === 0) {
@@ -122,4 +126,44 @@ function mostrar_rei() {
     num_rei++
 
     console.log(num_rei)
+}
+function E4_() {
+    const E4_mostrar = document.getElementById("E4_IMG")
+    if (peca_e4 % 2 === 0) {
+        E4_mostrar.classList.remove("invisivel")
+    }
+    else {
+        E4_mostrar.classList.add("invisivel")
+    }
+    peca_e4++
+}
+function E3_() {
+    const E3_mostrar = document.getElementById("E3_IMG")
+    if (peca_e3 % 2 === 0) {
+        E3_mostrar.classList.remove("invisivel")
+    }
+    else {
+        E3_mostrar.classList.add("invisivel")
+    }
+    peca_e3++
+}
+function D4_() {
+    const D4_mostrar = document.getElementById("D4_IMG")
+    if (peca_d4 % 2 === 0) {
+        D4_mostrar.classList.remove("invisivel")
+    }
+    else {
+        D4_mostrar.classList.add("invisivel")
+    }
+    peca_d4++
+}
+function F4_() {
+    const F4_mostrar = document.getElementById("F4_IMG")
+    if (peca_f4 % 2 === 0) {
+        F4_mostrar.classList.remove("invisivel")
+    }
+    else {
+        F4_mostrar.classList.add("invisivel")
+    }
+    peca_f4++
 }
